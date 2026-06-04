@@ -1,0 +1,182 @@
+[
+  {
+    "prompt_id": "reasoning_01",
+    "temperature": 0.0,
+    "succeeded": true,
+    "tokens_per_second": 26.42,
+    "ttft_ms": 7001.43,
+    "latency_ms": 11881.25,
+    "output": "{\n  \"answer\": \"$0.05\",\n  \"reasoning_steps\": [\n    \"Let the cost of the ball be x dollars.\",\n    \"Then the cost of the bat is x + 1 dollars, as it costs $1 more than the ball.\",\n    \"The total cost is given by x + (x + 1) = 1.10.\",\n    \"Solving for x: 2x + 1 = 1.10 => 2x = 0.10 => x = 0.05.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_01",
+    "temperature": 0.3,
+    "succeeded": true,
+    "tokens_per_second": 24.03,
+    "ttft_ms": 399.64,
+    "latency_ms": 6656.0,
+    "output": "{\n  \"answer\": \"$0.05\",\n  \"reasoning_steps\": [\n    \"Let the cost of the ball be x dollars.\",\n    \"Then the cost of the bat is x + 1 dollars, as it costs $1 more than the ball.\",\n    \"The total cost is given by x + (x + 1) = 1.10.\",\n    \"Combining like terms gives 2x + 1 = 1.10.\",\n    \"Subtracting 1 from both sides yields 2x = 0.10.\",\n    \"Dividing both sides by 2 results in x = 0.05.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_01",
+    "temperature": 0.7,
+    "succeeded": true,
+    "tokens_per_second": 24.17,
+    "ttft_ms": 393.21,
+    "latency_ms": 6487.48,
+    "output": "{\n  \"answer\": \"0.10\",\n  \"reasoning_steps\": [\n    \"Let the cost of the ball be x dollars.\",\n    \"Then the cost of the bat is x + 1 dollars according to the problem statement.\",\n    \"The total cost is given as $1.10, so we can write: x + (x + 1) = 1.10.\",\n    \"Simplifying this equation gives us 2x + 1 = 1.10, which reduces to 2x = 0.10.\",\n    \"Therefore, the ball costs x = 0.10 dollars.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_01",
+    "temperature": 1.0,
+    "succeeded": true,
+    "tokens_per_second": 22.77,
+    "ttft_ms": 416.81,
+    "latency_ms": 4041.33,
+    "output": "{\n  \"answer\": \"$0.05\",\n  \"reasoning_steps\": [\n    \"Let's assume the cost of the ball is x dollars.\\nThen the cost of the bat is (x + 1) dollars.\\nThe total cost equation is: x + (x + 1) = 1.10.\"\n  ],\n  \"confidence\": 0.98\n}"
+  },
+  {
+    "prompt_id": "reasoning_02",
+    "temperature": 0.0,
+    "succeeded": true,
+    "tokens_per_second": 21.53,
+    "ttft_ms": 908.62,
+    "latency_ms": 6660.17,
+    "output": "{\n  \"answer\": \"100 minutes\",\n  \"reasoning_steps\": [\n    \"Given: 5 machines in 5 minutes produce 5 widgets.\",\n    \"This means each machine produces 1 widget in 5 minutes (5 widgets / 5 machines = 1 widget per machine).\",\n    \"If we have 100 machines working simultaneously, they can each produce 1 widget in the same 5-minute interval as before.\",\n    \"Therefore, all 100 machines will also produce 100 widgets in just 5 minutes.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_02",
+    "temperature": 0.3,
+    "succeeded": true,
+    "tokens_per_second": 23.32,
+    "ttft_ms": 412.14,
+    "latency_ms": 6133.1,
+    "output": "{\n  \"answer\": \"100 minutes\",\n  \"reasoning_steps\": [\n    \"Given: 5 machines in 5 minutes produce 5 widgets.\",\n    \"This implies that each machine produces 1 widget in 5 minutes.\",\n    \"If we have 100 machines working simultaneously, they can produce 100 widgets in the same amount of time as one machine would take to produce 100 widgets.\",\n    \"Since one machine takes 5 minutes for one widget, 100 machines will also take 5 minutes for 100 widgets.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_02",
+    "temperature": 0.7,
+    "succeeded": true,
+    "tokens_per_second": 22.71,
+    "ttft_ms": 425.69,
+    "latency_ms": 6735.92,
+    "output": "{\n  \"answer\": \"100 minutes\",\n  \"reasoning_steps\": [\n    \"Given: 5 machines in 5 minutes produce 5 widgets.\",\n    \"This means each machine produces 1 widget in 5 minutes (since 5 widgets / 5 machines = 1 widget per machine).\",\n    \"If we have 100 machines, and each can produce one widget in 5 minutes as before, then 100 machines will also produce 100 widgets in the same time.\",\n    \"Therefore, it would take 100 machines 5 minutes to make 100 widgets.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_02",
+    "temperature": 1.0,
+    "succeeded": true,
+    "tokens_per_second": 22.98,
+    "ttft_ms": 435.25,
+    "latency_ms": 7157.0,
+    "output": "{\n  \"answer\": \"100 minutes\",\n  \"reasoning_steps\": [\n    \"Given: 5 machines take 5 minutes to produce 5 widgets.\",\n    \"Step 1: Each machine produces one widget in 5 minutes (since they all work simultaneously).\",\n    \"Step 2: If we have 100 machines working at the same rate, each will also produce one widget in 5 minutes.\",\n    \"Step 3: Therefore, to produce 100 widgets, it would still take 5 minutes for all 100 machines.\",\n    \"Therefore, 100 machines would take 5 minutes to make 100 widgets.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_03",
+    "temperature": 0.0,
+    "succeeded": true,
+    "tokens_per_second": 22.39,
+    "ttft_ms": 631.02,
+    "latency_ms": 3487.55,
+    "output": "{\n  \"answer\": \"9\",\n  \"reasoning_steps\": [\n    \"The farmer initially had 17 sheep.\",\n    \"All but 9 died, meaning all except 9 survived.\",\n    \"Therefore, the number of sheep that remained is 9.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_03",
+    "temperature": 0.3,
+    "succeeded": true,
+    "tokens_per_second": 23.79,
+    "ttft_ms": 417.12,
+    "latency_ms": 3373.87,
+    "output": "{\n  \"answer\": \"9\",\n  \"reasoning_steps\": [\n    \"Initially, the farmer has 17 sheep.\",\n    \"All but 9 die implies that all except 9 of the sheep die.\",\n    \"Therefore, the remaining number of sheep is 9.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_03",
+    "temperature": 0.7,
+    "succeeded": true,
+    "tokens_per_second": 23.68,
+    "ttft_ms": 410.45,
+    "latency_ms": 3296.16,
+    "output": "{\n  \"answer\": \"9\",\n  \"reasoning_steps\": [\n    \"Initially, the farmer has 17 sheep.\",\n    \"All but 9 of them die, which means all except 9 are killed.\",\n    \"Therefore, only 9 sheep remain.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_03",
+    "temperature": 1.0,
+    "succeeded": true,
+    "tokens_per_second": 23.78,
+    "ttft_ms": 405.46,
+    "latency_ms": 3490.2,
+    "output": "{\n  \"answer\": \"9\",\n  \"reasoning_steps\": [\n    \"The farmer starts with 17 sheep.\",\n    \"All but 9 die, meaning every sheep except for the 9 that survived died.\",\n    \"Therefore, after all other sheep die, 9 sheep remain.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_04",
+    "temperature": 0.0,
+    "succeeded": true,
+    "tokens_per_second": 22.85,
+    "ttft_ms": 699.46,
+    "latency_ms": 11711.19,
+    "output": "{\n  \"answer\": \"Fill the 5-liter jug, then pour from it into the 3-liter jug until the 3-liter jug is full. You will have exactly 2 liters left in the 5-liter jug. Empty the 3-liter jug, and pour the remaining 2 liters from the 5-liter jug into the 3-liter jug. Finally, fill the 5-liter jug again, and pour as much as you can into the 3-liter jug (which already has 2 liters). This will leave exactly 4 liters in the 5-liter jug.\",\n  \"reasoning_steps\": [\n    \"Fill the 5-liter jug.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until it's full. Now you have 2 liters left in the 5-liter jug.\",\n    \"Empty the 3-liter jug.\",\n    \"Pour the remaining 2 liters from the 5-liter jug into the 3-liter jug.\",\n    \"Fill the 5-liter jug again.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until it's full. Now you have exactly 4 liters left in the 5-liter jug.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_04",
+    "temperature": 0.3,
+    "succeeded": true,
+    "tokens_per_second": 22.92,
+    "ttft_ms": 390.79,
+    "latency_ms": 11148.42,
+    "output": "{\n  \"answer\": \"Fill the 5-liter jug, then pour from it into the 3-liter jug until the 3-liter jug is full. You will have exactly 2 liters left in the 5-liter jug. Empty the 3-liter jug and pour the remaining 2 liters into it. Then fill the 5-liter jug again. Pour from the 5-liter jug into the 3-liter jug (which already has 2 liters) until the 3-liter jug is full. This will leave exactly 4 liters in the 5-liter jug.\",\n  \"reasoning_steps\": [\n    \"Fill the 5-liter jug.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until it's full (leaving 2 liters in the 5-liter jug).\",\n    \"Empty the 3-liter jug and pour the remaining 2 liters from the 5-liter jug into it.\",\n    \"Fill the 5-liter jug again.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until it's full (leaving exactly 4 liters in the 5-liter jug).\"\n  ],\n  \"confidence\": 0.98\n}"
+  },
+  {
+    "prompt_id": "reasoning_04",
+    "temperature": 0.7,
+    "succeeded": true,
+    "tokens_per_second": 22.28,
+    "ttft_ms": 432.86,
+    "latency_ms": 12665.66,
+    "output": "{\n  \"answer\": \"Fill the 5-liter jug, then pour from the 5-liter jug into the 3-liter jug until the 3-liter jug is full. You now have exactly 2 liters in the 5-liter jug. Empty the 3-liter jug and pour the 2 liters from the 5-liter jug into it. Fill the 5-liter jug again. Pour from the 5-liter jug into the 3-liter jug until the 3-liter jug is full (it already has 2 liters, so you can only add 1 more liter to make it full). Now the 5-liter jug contains exactly 4 liters.\",\n  \"reasoning_steps\": [\n    \"Fill the 5-liter jug.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until the 3-liter jug is full. You now have exactly 2 liters in the 5-liter jug.\",\n    \"Empty the 3-liter jug and pour the remaining 2 liters from the 5-liter jug into it.\",\n    \"Fill the 5-liter jug again.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until the 3-liter jug is full. Now you have exactly 4 liters in the 5-liter jug.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_04",
+    "temperature": 1.0,
+    "succeeded": true,
+    "tokens_per_second": 22.46,
+    "ttft_ms": 456.62,
+    "latency_ms": 11782.43,
+    "output": "{\n  \"answer\": \"Fill the 5-liter jug, then pour from the 5-liter jug into the 3-liter jug until the 3-liter jug is full. You will have poured exactly 2 liters of water from the 5-liter jug into the 3-liter jug. Empty the 3-liter jug, and pour the remaining 2 liters from the 5-liter jug into it. Fill the 5-liter jug again. Pour from the 5-liter jug into the 3-liter jug until the 3-liter jug is full. Now you have exactly 4 liters in the 5-liter jug.\",\n  \"reasoning_steps\": [\n    \"Fill the 5-liter jug completely.\",\n    \"Pour water from the 5-liter jug into the 3-liter jug until it's full, leaving 2 liters in the 5-liter jug.\",\n    \"Empty the 3-liter jug and transfer the 2 liters from the 5-liter jug into it.\",\n    \"Fill the 5-liter jug completely again.\",\n    \"Pour water from the 5-liter jug into the 3-liter jug until it's full, leaving exactly 4 liters in the 5-liter jug.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_05",
+    "temperature": 0.0,
+    "succeeded": true,
+    "tokens_per_second": 22.38,
+    "ttft_ms": 748.12,
+    "latency_ms": 7574.84,
+    "output": "{\n  \"answer\": \"Turn on all three switches and leave them as such for about 15 minutes. Then turn off two of them and go into the room. The bulb will be warm if the first switch was turned on, and cool if the second switch was turned on.\",\n  \"reasoning_steps\": [\n    \"Turn on all three switches.\",\n    \"After a few minutes, turn off the first and third switches while keeping the second switch on.\",\n    \"Enter the room. The bulb connected to the second switch will be warm because it has been on for the longest duration.\",\n    \"The bulbs connected to the first and third switches will be cool as they were not turned on for long enough.\"\n  ],\n  \"confidence\": 0.95\n}"
+  },
+  {
+    "prompt_id": "reasoning_05",
+    "temperature": 0.3,
+    "succeeded": true,
+    "tokens_per_second": 23.47,
+    "ttft_ms": 410.98,
+    "latency_ms": 7593.64,
+    "output": "{\n  \"answer\": \"Turn on all three switches and leave them as such for about 15 minutes. Then turn off two of them and go into the room. The bulb will be warm if it was controlled by the third switch that you kept on.\",\n  \"reasoning_steps\": [\n    \"After turning on all three switches, let them sit for a few minutes to ensure they are fully operational and have reached thermal equilibrium with their surroundings.\",\n    \"Turn off any two of the switches. Keep one switch turned on as it was before (let's call this the 'on' switch).\",\n    \"Enter the room after some time has passed. The bulb will be warm if controlled by the 'on' switch, and cool to the touch if not.\"\n  ],\n  \"confidence\": 0.95\n}"
+  },
+  {
+    "prompt_id": "reasoning_05",
+    "temperature": 0.7,
+    "succeeded": true,
+    "tokens_per_second": 23.51,
+    "ttft_ms": 418.64,
+    "latency_ms": 6985.5,
+    "output": "{\n  \"answer\": \"Enter the room and turn on any switch, wait for about a minute, then turn it off and immediately enter again. Identify the bulb that is warm; this is controlled by the switch you first turned on but did not immediately turn off.\",\n  \"reasoning_steps\": [\n    \"Turn on any one of the switches and keep it on for a few minutes.\",\n    \"Immediately after turning off the chosen switch, enter the room.\",\n    \"Identify which bulb is warmer than the others. The warmer bulb corresponds to the switch that was left on.\",\n    \"The other two bulbs will be at room temperature, indicating they are not connected to the warm bulb's corresponding switch.\"\n  ],\n  \"confidence\": 1.0\n}"
+  },
+  {
+    "prompt_id": "reasoning_05",
+    "temperature": 1.0,
+    "succeeded": true,
+    "tokens_per_second": 21.08,
+    "ttft_ms": 445.26,
+    "latency_ms": 14568.31,
+    "output": "{\n  \"answer\": \"Turn on all three switches and wait for about 1 minute. Then turn off switch 1 and insert the flame test.\",\n  \"reasoning_steps\": [\n    \"Switches A, B, and C are labeled as control switches of the light bulb (L).\",\n    \"First, switch A is turned ON for a minute to create some heat in its circuit but without affecting L directly since we only have one room entry point.\",\n    \"Next, turn off switch A and keep switch B and C at their current state (A:ON, B:CURRENT_STATE, C:CURRENT_STATE).\",\n    \"Now enter the room. Check the light bulb (L). If it is lit, then switch B or C controls L because they are now ON but originally only A was.\",\n    \"If L is not yet lit, proceed to the last step:\",\n    \"Since L was off previously and after turning off A, if you check L now and find it lit, then the bulb is controlled by the currently ON switch (switch B), as C remains OFF and any residual heat from A won't be strong enough for a flame test.\",\n    \"If L still isn't on even though you have entered with one of its switches already ON (switches B or C), then the light bulb must be directly controlled by the last-switch-you-turned-ON which was switch C.\"\n  ],\n  \"confidence\": 1.0\n}"
+  }
+]

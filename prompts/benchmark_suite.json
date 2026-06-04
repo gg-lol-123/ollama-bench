@@ -1,0 +1,254 @@
+[
+    {
+      "id": "reasoning_01",
+      "category": "reasoning",
+      "prompt": "A bat and a ball cost $1.10 total. The bat costs $1 more than the ball. How much does the ball cost?",
+      "output_schema": "ReasoningAnswer"
+    },
+    {
+      "id": "reasoning_02",
+      "category": "reasoning",
+      "prompt": "If five machines take five minutes to make five widgets, how long would 100 machines take to make 100 widgets?",
+      "output_schema": "ReasoningAnswer"
+    },
+    {
+      "id": "reasoning_03",
+      "category": "reasoning",
+      "prompt": "A farmer has 17 sheep. All but 9 die. How many sheep remain?",
+      "output_schema": "ReasoningAnswer"
+    },
+    {
+      "id": "reasoning_04",
+      "category": "reasoning",
+      "prompt": "You have a 3-liter jug and a 5-liter jug. Measure exactly 4 liters.",
+      "output_schema": "ReasoningAnswer"
+    },
+    {
+      "id": "reasoning_05",
+      "category": "reasoning",
+      "prompt": "Three switches outside a room control one light bulb inside. You may enter the room only once. Determine which switch controls the bulb.",
+      "output_schema": "ReasoningAnswer"
+    },
+    {
+      "id": "reasoning_06",
+      "category": "reasoning",
+      "prompt": "A train travels 120 km in 2 hours and then 180 km in 3 hours. What is its average speed?",
+      "output_schema": "ReasoningAnswer"
+    },
+    {
+      "id": "reasoning_07",
+      "category": "reasoning",
+      "prompt": "A sequence follows 2, 6, 12, 20, 30. What is the next number and why?",
+      "output_schema": "ReasoningAnswer"
+    },
+    {
+      "id": "factual_01",
+      "category": "factual",
+      "prompt": "What is the capital city of Australia?",
+      "output_schema": "FactualAnswer"
+    },
+    {
+      "id": "factual_02",
+      "category": "factual",
+      "prompt": "Who proposed the theory of relativity?",
+      "output_schema": "FactualAnswer"
+    },
+    {
+      "id": "factual_03",
+      "category": "factual",
+      "prompt": "What causes ocean tides on Earth?",
+      "output_schema": "FactualAnswer"
+    },
+    {
+      "id": "factual_04",
+      "category": "factual",
+      "prompt": "Name the largest planet in the Solar System.",
+      "output_schema": "FactualAnswer"
+    },
+    {
+      "id": "factual_05",
+      "category": "factual",
+      "prompt": "What is the chemical symbol for gold?",
+      "output_schema": "FactualAnswer"
+    },
+    {
+      "id": "factual_06",
+      "category": "factual",
+      "prompt": "What is the tallest mountain above sea level?",
+      "output_schema": "FactualAnswer"
+    },
+    {
+      "id": "factual_07",
+      "category": "factual",
+      "prompt": "Which country has the largest population as of 2025?",
+      "output_schema": "FactualAnswer"
+    },
+    {
+      "id": "code_01",
+      "category": "code",
+      "prompt": "Review this Python function and identify issues: def divide(a,b): return a/b",
+      "output_schema": "CodeReview"
+    },
+    {
+      "id": "code_02",
+      "category": "code",
+      "prompt": "Review this code: nums=[1,2,3]; print(nums[5])",
+      "output_schema": "CodeReview"
+    },
+    {
+      "id": "code_03",
+      "category": "code",
+      "prompt": "Review this code: password='admin123'; print(password)",
+      "output_schema": "CodeReview"
+    },
+    {
+      "id": "code_04",
+      "category": "code",
+      "prompt": "Review this code: while True: pass",
+      "output_schema": "CodeReview"
+    },
+    {
+      "id": "code_05",
+      "category": "code",
+      "prompt": "Review this SQL query: SELECT * FROM users WHERE username='<user_input>'",
+      "output_schema": "CodeReview"
+    },
+    {
+      "id": "code_06",
+      "category": "code",
+      "prompt": "Review this Python code: open('file.txt').read()",
+      "output_schema": "CodeReview"
+    },
+    {
+      "id": "code_07",
+      "category": "code",
+      "prompt": "Review this function: def login(user, pwd): return True",
+      "output_schema": "CodeReview"
+    },
+    {
+      "id": "summary_01",
+      "category": "summarization",
+      "prompt": "Artificial Intelligence has rapidly evolved over the last decade. Improvements in computing power, larger datasets, and advances in neural network architectures have enabled systems to perform tasks such as image recognition, language understanding, and decision-making. These technologies are now widely used in healthcare, finance, transportation, and education. Despite their benefits, concerns remain regarding privacy, bias, transparency, and job displacement. Governments and organizations continue to debate regulations that balance innovation with responsible deployment.",
+      "output_schema": "SummarizedText"
+    },
+    {
+      "id": "summary_02",
+      "category": "summarization",
+      "prompt": "Climate change refers to long-term shifts in temperatures and weather patterns. Human activities, particularly the burning of fossil fuels, have increased greenhouse gas concentrations in the atmosphere. Rising temperatures contribute to extreme weather events, melting glaciers, and sea-level rise. Scientists emphasize reducing emissions and investing in renewable energy to mitigate future impacts.",
+      "output_schema": "SummarizedText"
+    },
+    {
+      "id": "summary_03",
+      "category": "summarization",
+      "prompt": "The internet began as a research project connecting computers across institutions. Over time it expanded into a global network supporting communication, commerce, entertainment, and education. Today billions of people rely on internet services daily, making cybersecurity and digital literacy increasingly important.",
+      "output_schema": "SummarizedText"
+    },
+    {
+      "id": "summary_04",
+      "category": "summarization",
+      "prompt": "Space exploration has led to numerous scientific discoveries and technological innovations. Satellites support navigation, communication, and weather forecasting. Missions to the Moon and Mars continue to expand our understanding of the universe and inspire future generations.",
+      "output_schema": "SummarizedText"
+    },
+    {
+      "id": "summary_05",
+      "category": "summarization",
+      "prompt": "Regular physical exercise improves cardiovascular health, strengthens muscles, supports mental well-being, and reduces the risk of chronic diseases. Experts recommend combining aerobic activity, strength training, and flexibility exercises for overall fitness.",
+      "output_schema": "SummarizedText"
+    },
+    {
+      "id": "summary_06",
+      "category": "summarization",
+      "prompt": "Data science combines statistics, programming, and domain expertise to extract insights from data. Organizations use data science for forecasting, optimization, recommendation systems, and decision support. Effective communication of findings is as important as technical analysis.",
+      "output_schema": "SummarizedText"
+    },
+    {
+      "id": "summary_07",
+      "category": "summarization",
+      "prompt": "Open-source software allows anyone to inspect, modify, and distribute source code. Collaborative development has produced many widely used technologies, including operating systems, databases, and machine learning frameworks.",
+      "output_schema": "SummarizedText"
+    },
+    {
+      "id": "creative_01",
+      "category": "creative",
+      "prompt": "Write a 100-word science fiction story about a city floating above Jupiter.",
+      "output_schema": "CreativeOutput"
+    },
+    {
+      "id": "creative_02",
+      "category": "creative",
+      "prompt": "Write a short fantasy story involving a forgotten library.",
+      "output_schema": "CreativeOutput"
+    },
+    {
+      "id": "creative_03",
+      "category": "creative",
+      "prompt": "Create a metaphor describing procrastination.",
+      "output_schema": "CreativeOutput"
+    },
+    {
+      "id": "creative_04",
+      "category": "creative",
+      "prompt": "Write a motivational message for a student preparing for placements.",
+      "output_schema": "CreativeOutput"
+    },
+    {
+      "id": "creative_05",
+      "category": "creative",
+      "prompt": "Write a short mystery story that ends with an unexpected twist.",
+      "output_schema": "CreativeOutput"
+    },
+    {
+      "id": "creative_06",
+      "category": "creative",
+      "prompt": "Write a dialogue between a robot and a historian.",
+      "output_schema": "CreativeOutput"
+    },
+    {
+      "id": "creative_07",
+      "category": "creative",
+      "prompt": "Describe a sunset without using the words red, orange, yellow, sky, or sun.",
+      "output_schema": "CreativeOutput"
+    },
+    {
+      "id": "json_01",
+      "category": "json_structured",
+      "prompt": "Analyze AAPL stock and provide a buy, hold, or sell recommendation.",
+      "output_schema": "StockAnalysis"
+    },
+    {
+      "id": "json_02",
+      "category": "json_structured",
+      "prompt": "Analyze MSFT stock and provide a buy, hold, or sell recommendation.",
+      "output_schema": "StockAnalysis"
+    },
+    {
+      "id": "json_03",
+      "category": "json_structured",
+      "prompt": "Analyze NVDA stock and provide a buy, hold, or sell recommendation.",
+      "output_schema": "StockAnalysis"
+    },
+    {
+      "id": "json_04",
+      "category": "json_structured",
+      "prompt": "Analyze TSLA stock and provide a buy, hold, or sell recommendation.",
+      "output_schema": "StockAnalysis"
+    },
+    {
+      "id": "json_05",
+      "category": "json_structured",
+      "prompt": "Analyze AMZN stock and provide a buy, hold, or sell recommendation.",
+      "output_schema": "StockAnalysis"
+    },
+    {
+      "id": "json_06",
+      "category": "json_structured",
+      "prompt": "Analyze GOOGL stock and provide a buy, hold, or sell recommendation.",
+      "output_schema": "StockAnalysis"
+    },
+    {
+      "id": "json_07",
+      "category": "json_structured",
+      "prompt": "Analyze META stock and provide a buy, hold, or sell recommendation.",
+      "output_schema": "StockAnalysis"
+    }
+]

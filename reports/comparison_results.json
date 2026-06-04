@@ -1,0 +1,1920 @@
+{
+  "model_summary": {
+    "phi3:latest": {
+      "prompt_count": 42,
+      "success_rate_percent": 88.1,
+      "avg_tokens_per_second": 12.64,
+      "avg_ttft_ms": 1866.13,
+      "avg_latency_ms": 8705.94,
+      "memory_info": "Not Loaded"
+    },
+    "llama3.2:latest": {
+      "prompt_count": 42,
+      "success_rate_percent": 76.19,
+      "avg_tokens_per_second": 19.26,
+      "avg_ttft_ms": 1508.81,
+      "avg_latency_ms": 4889.02,
+      "memory_info": "Not Loaded"
+    },
+    "qwen2.5:3b": {
+      "prompt_count": 42,
+      "success_rate_percent": 100.0,
+      "avg_tokens_per_second": 22.99,
+      "avg_ttft_ms": 900.33,
+      "avg_latency_ms": 4509.53,
+      "memory_info": "qwen2.5:3b    357c53fb659c    2.9 GB    100% GPU     4096       4 minutes from now"
+    }
+  },
+  "raw_results": [
+    {
+      "model": "phi3:latest",
+      "prompt_id": "reasoning_01",
+      "category": "reasoning",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 12.54,
+        "time_to_first_token_ms": 8139.57,
+        "total_latency_ms": 17631.74,
+        "tokens_generated": 119,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"answer\": \"$0.10\",\n  \"reasoning_steps\": [\n    \"Let x represent the price of the ball.\",\n    \"Then, the bat costs $x + $1.\",\n    \"The total cost ...$x + $1) (bat) = $1.10',\n    \"Combining like terms 2$x + $1 = $1.10\",\n    \"$x = $0.05.\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": "Invalid control character at: line 6 column 48 (char 175)"
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "reasoning_02",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 11.76,
+        "time_to_first_token_ms": 966.41,
+        "total_latency_ms": 7759.57,
+        "tokens_generated": 80,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"5 minutes\",\n\n  \"reasoning_steps\": [\n\n    \"One machine takes one minute per widget.\",\n\n    \"With ten times more machines, the rate of production is also increased by tenfold.\"\n\n  ],\n\n  \"confidence\": 1.0\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "reasoning_03",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 9.63,
+        "time_to_first_token_ms": 1418.42,
+        "total_latency_ms": 8786.1,
+        "tokens_generated": 71,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"answer\": \"9\",\n  \"reasoning_steps\": [\n    \"The phrase 'all but 9' means that all except for nine of the original number died.\",\n    \"Therefore, there are still 9 sheep remaining.\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "reasoning_04",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 11.81,
+        "time_to_first_token_ms": 1362.97,
+        "total_latency_ms": 8310.5,
+        "tokens_generated": 82,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"Fill the 3-liter jug, then fill the remainder of the 5-liter jug with it.\",\n\n  \"reasoning_steps\": [\n\n    \"Fill the 3-liter jug to its full capacity.\"\n\n  ],\n\n  \"confidence\": 1.0\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "reasoning_05",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.06,
+        "time_to_first_token_ms": 997.39,
+        "total_latency_ms": 7344.28,
+        "tokens_generated": 83,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"answer\": \"Switch A\",\n  \"reasoning_steps\": [\n    \"Turn on Switch A and wait for a few minutes.\",\n    \"After waiting, turn off Switch A and immediately flip Switch B to see if the bulb is warm or not lit.\"\n  ],\n  \"confidence\": 0.95\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "reasoning_06",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 9.86,
+        "time_to_first_token_ms": 1010.25,
+        "total_latency_ms": 13698.04,
+        "tokens_generated": 125,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"answer\": \"60 km/h\",\n  \"reasoning_steps\": [\n    \"First, calculate the total distance traveled: 120 km + 180 km = 300 km.\",\n    \"Then, find the total time taken: 2 hours + 3 hours = 5 hours.\",\n    \"Finner average speed by dividing total distance by total time: 300 km / 5 h = 60 km/h.\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "reasoning_07",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 10.19,
+        "time_to_first_token_ms": 1088.49,
+        "total_latency_ms": 13263.44,
+        "tokens_generated": 124,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"42\",\n\n  \"reasoning_steps\": [\n\n    \"The difference between consecutive numbers increases by 2 each time (6-2=4, 12-6=6, 20-12=8). The next difference should be 10.\",\n\n    \"Add the last number in the sequence and its following difference: 30 + 10 = 40.\"\n\n  ],\n\n  \"confidence\": 0.95\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "factual_01",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.16,
+        "time_to_first_token_ms": 2470.15,
+        "total_latency_ms": 5587.36,
+        "tokens_generated": 41,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"answer\": \"Canberra\",\n  \"is_certain\": true,\n  \"sources_mentioned\": [\"Wikipedia\"]\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "factual_02",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 11.49,
+        "time_to_first_token_ms": 1302.71,
+        "total_latency_ms": 6784.94,
+        "tokens_generated": 63,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"Albert Einstein\",\n\n  \"is_certain\": true,\n\n  \"sources_mentioned\": [\"https://en.wikipedia.org/wiki/Theory_of_relativity\"]\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "factual_03",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 11.78,
+        "time_to_first_token_ms": 792.45,
+        "total_latency_ms": 5798.67,
+        "tokens_generated": 59,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"Gravitational pull of the moon and sun.\",\n\n  \"is_certain\": true,\n\n  \"sources_mentioned\": [\"Wikipedia\", \"National Ocean Service\"]\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "factual_04",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.56,
+        "time_to_first_token_ms": 1276.09,
+        "total_latency_ms": 5019.57,
+        "tokens_generated": 47,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"Jupiter\",\n\n  \"is_certain\": true,\n\n  \"sources_mentioned\": [\"Wikipedia\"]\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "factual_05",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 11.59,
+        "time_to_first_token_ms": 1274.66,
+        "total_latency_ms": 5242.2,
+        "tokens_generated": 46,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"Au\",\n\n  \"is_certain\": true,\n\n  \"sources_mentioned\": [\"Wikipedia\"]\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "factual_06",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 11.76,
+        "time_to_first_token_ms": 939.39,
+        "total_latency_ms": 4939.95,
+        "tokens_generated": 47,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"Mount Everest\",\n\n  \"is_certain\": true,\n\n  \"sources_mentioned\": [\"National Geographic\"]\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "factual_07",
+      "category": "factual",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 13.41,
+        "time_to_first_token_ms": 1461.71,
+        "total_latency_ms": 6904.27,
+        "tokens_generated": 73,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"answer\": \"China\",\n\n  \"is_certain\": true,\n\n  \"sources_mentioned\": [\"United Nations demographic reports\"]\n\n}\n\n```\n\n\n## Instruction with Added Complexity (Diffinated by at least {ct} more constraints)",
+      "failure_reason": "Extra data: line 11 column 1 (char 114)"
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "code_01",
+      "category": "code",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 13.09,
+        "time_to_first_token_ms": 2524.7,
+        "total_latency_ms": 10160.48,
+        "tokens_generated": 100,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\n    {\n      \"description\": \"The code does not handle the case when 'b' is zero.\",\n      \"issue_line\": \"return a/b\"\n    }\n  ],\n  \"suggested_fix\": \"Check if b equals to zero before performing division, and return an appropriate message or value.\"\n}",
+      "failure_reason": "1 validation error for CodeReview\nissues.0\n  Input should be a valid string [type=string_type, input_value={'description': \"The code...sue_line': 'return a/b'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "code_02",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.4,
+        "time_to_first_token_ms": 1137.38,
+        "total_latency_ms": 8518.31,
+        "tokens_generated": 99,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\n    \"Attempt to access an index out of range in the 'nums' list.\"\n  ],\n  \"suggested_fix\": \"Check if the index is within the bounds of the list before accessing it. For example, use `if (index < nums.length):`\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "code_03",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.36,
+        "time_to_first_token_ms": 935.98,
+        "total_latency_ms": 9247.1,
+        "tokens_generated": 111,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\n    \"Printing sensitive information like passwords is a security risk.\",\n    \"Code should not output plaintext credentials.\"\n  ],\n  \"suggested_fix\": \"Store and handle password data securely using hashing algorithms, avoid printing or exposing them at all costs. Use environment variables for storing such secrets if necessary in the code execution context.\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "code_04",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.58,
+        "time_to_first_token_ms": 655.34,
+        "total_latency_ms": 5735.24,
+        "tokens_generated": 69,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"has_bugs\": true,\n  \"severity\": \"none\",\n  \"issues\": [\n    \"Infinite loop without a break condition\"\n  ],\n  \"suggested_fix\": \"Add an appropriate exit condition to the while loop.\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "code_05",
+      "category": "code",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 13.08,
+        "time_to_first_token_ms": 4798.81,
+        "total_latency_ms": 10762.17,
+        "tokens_generated": 78,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\n    {\n      \"issue\": \"SQL Injection Risk\"\n    }\n  ],\n  \"suggested_fix\": \"Use parameterized queries or prepared statements to prevent SQL injection.\"\n}\n```",
+      "failure_reason": "1 validation error for CodeReview\nissues.0\n  Input should be a valid string [type=string_type, input_value={'issue': 'SQL Injection Risk'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "code_06",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.32,
+        "time_to_first_token_ms": 958.74,
+        "total_latency_ms": 8541.34,
+        "tokens_generated": 101,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\n    \"Attempt to read a file without handling potential I/O errors.\",\n    \"Lack of context about the purpose and content of 'file.txt'.\"\n  ],\n  \"suggested_fix\": \"Use try-except block for error handling, specify expected format or contents before reading:\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "code_07",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.69,
+        "time_to_first_token_ms": 4792.35,
+        "total_latency_ms": 13621.68,
+        "tokens_generated": 112,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\n    \"The 'login' function lacks authentication and authorization mechanisms.\",\n    \"'pwd' parameter is not used to verify user credentials.\"\n  ],\n  \"suggested_fix\": \"Implement a secure way of verifying the username against stored hashed passwords, using appropriate libraries or frameworks. Ensure that sensitive information like plaintext passwords are never handled directly in code.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "summary_01",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.67,
+        "time_to_first_token_ms": 4642.09,
+        "total_latency_ms": 13242.99,
+        "tokens_generated": 109,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"summary\": \"Artificial Intelligence has evolved rapidly over the last decade due to advancements in computing power, larger datasets, and neural network architectures.\",\n  \"key_points\": [\n    \"AI is used widely across healthcare, finance, transportation, education\",\n    \"Concerns exist about privacy, bias, transparency, job displacement\"\n  ],\n  \"sentiment\": \"neutral\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "summary_02",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.6,
+        "time_to_first_token_ms": 1670.83,
+        "total_latency_ms": 12383.77,
+        "tokens_generated": 135,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"summary\": \"Human activities like burning fossil fuels are causing climate change by increasing greenhouse gases, leading to extreme weather events, melting glaciers, sea-level rise.\",\n  \"key_points\": [\n    \"Climate change refers to long-term shifts in temperatures and weather patterns\",\n    \"Human activities increase atmospherin concentrations of greenhouse gases\",\n    \"Rising temperatures contribute to extreme weather events, melting glaciers, sea-level rise\"\n  ],\n  \"sentiment\": \"negative\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "summary_03",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.17,
+        "time_to_first_token_ms": 1298.83,
+        "total_latency_ms": 11928.4,
+        "tokens_generated": 140,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"summary\": \"The Internet started as an academic project connecting computers across institutions for research purposes but has grown into a global system facilitating communication, commerce, entertainment, education, with billions of users daily underscoring the need for cybersecurity and digital literacy.\",\n  \"key_points\": [\n    \"Originated from a research initiative to link computers across institutions\",\n    \"Expanded into an all-encompassing global network supporting various human activities\",\n    \"Billions of people worldwide depend on internet services for daily tasks and interactions\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "summary_04",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.45,
+        "time_to_first_token_ms": 1257.93,
+        "total_latency_ms": 9140.83,
+        "tokens_generated": 106,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"summary\": \"Space exploration has led to numerous scientific discoveries and technological innovations with satellites supporting navigation, communication, and weather forecasting; missions to the Moon and Mars continue to expand our understanding of the universe.\",\n  \"key_points\": [\n    \"Scientific discoveries\",\n    \"Technological innovations\",\n    \"Supports satellite technology for various applications\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "summary_05",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.4,
+        "time_to_first_token_ms": 1271.24,
+        "total_latency_ms": 11114.88,
+        "tokens_generated": 132,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"summary\": \"Regular physical exercise improves cardiovascular health, muscle strength, mental well-being, and reduces chronic disease risk.\",\n\n  \"key_points\": [\n\n    \"Improves heart function\",\n\n    \"Strengthens body muscles\",\n\n    \"Supports psychological state\",\n\n    \"Lowers likelihood of long-term illnesses\",\n\n    \"Enhances overall fitness\"\n\n  ],\n\n  \"sentiment\": \"positive\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "summary_06",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.4,
+        "time_to_first_token_ms": 1256.31,
+        "total_latency_ms": 7603.2,
+        "tokens_generated": 85,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"summary\": \"Data Science integrates statistics, programming skills with domain knowledge to derive insights from datasets.\",\n  \"key_points\": [\n    \"Forecasting\",\n    \"Optimization\",\n    \"Recommendation systems\",\n    \"Decision support\"\n  ],\n  \"sentiment\": \"positive\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "summary_07",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.06,
+        "time_to_first_token_ms": 1680.14,
+        "total_latency_ms": 7716.85,
+        "tokens_generated": 79,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"summary\": \"Open-source software fosters collaborative development leading to widespde technology.\",\n  \"key_points\": [\n    \"Inspection\",\n    \"Modification\",\n    \"Distribution\",\n    \"Collaboration\"\n  ],\n  \"sentiment\": \"positive\"\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "creative_01",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.35,
+        "time_to_first_token_ms": 3205.25,
+        "total_latency_ms": 7398.86,
+        "tokens_generated": 56,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"content\": \"In orbit around gas giant, humans thrive in domes of glass and steel; gravity's grip loosened by technology unknown to Earth.\",\n  \"word_count\": 41\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "creative_02",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.38,
+        "time_to_first_token_ms": 925.21,
+        "total_latency_ms": 7115.16,
+        "tokens_generated": 83,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"content\": \"In the heart of an ancient forest, there lay a hidden grove where once stood the grand Library of Eldoria. Its towering spires and endless shelves were home to countless tomes that whispered secrets from times long past.\",\n\n  \"word_count\": 43\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "creative_03",
+      "category": "creative",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 13.18,
+        "time_to_first_token_ms": 2813.1,
+        "total_latency_ms": 8731.32,
+        "tokens_generated": 78,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"creative_output\": {\n    \"content\": \"Procrastination is like an insidious vine that creeps into your daily routine, wrapping itself tightly around tasks and suffocating productivity until the day's light fades.\",\n    \"word_count\": 49\n  }\n}\n```",
+      "failure_reason": "2 validation errors for CreativeOutput\ncontent\n  Field required [type=missing, input_value={'creative_output': {'con...es.\", 'word_count': 49}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nword_count\n  Field required [type=missing, input_value={'creative_output': {'con...es.\", 'word_count': 49}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "creative_04",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.26,
+        "time_to_first_token_ms": 2817.69,
+        "total_latency_ms": 6888.39,
+        "tokens_generated": 54,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"content\": \"Your dedication to excellence will shine through in your work, and you'll make an impactful impression on all the professionals.\",\n  \"word_count\": 28\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "creative_05",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.19,
+        "time_to_first_token_ms": 1445.56,
+        "total_latency_ms": 7206.6,
+        "tokens_generated": 76,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"content\": \"The clock struck midnight as Detective Eliza Hart entered the dimly lit room, her eyes immediately drawn to the shattered vase on the floor and a single red feather floating gently in the air.\",\n\n  \"word_count\": 52\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "creative_06",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.72,
+        "time_to_first_token_ms": 2847.0,
+        "total_latency_ms": 6463.22,
+        "tokens_generated": 46,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n{\n  \"content\": \"Historian, I've compiled an extensive timeline of significant events that shaped our world.\",\n  \"word_count\": 52\n}\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "creative_07",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.46,
+        "time_to_first_token_ms": 1237.99,
+        "total_latency_ms": 6067.6,
+        "tokens_generated": 65,
+        "model": "phi3:latest"
+      },
+      "raw_output": "{\n  \"content\": \"As daylight wanes and shadows elongate across rolling hills of amber hues, an ethereal glow envelops everything in sight with warmth that whispers promises of cooler night ahead.\",\n  \"word_count\": 32\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "json_01",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.72,
+        "time_to_first_token_ms": 3568.2,
+        "total_latency_ms": 10717.79,
+        "tokens_generated": 91,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"ticker\": \"AAPL\",\n\n  \"signal\": \"HOLD\",\n\n  \"confidence\": 0.75,\n\n  \"reasoning\": \"The stock price has been relatively stable with a slight upward trend in the past quarter; however, market volatility and potential regulatory changes warrant caution.\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "json_02",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.89,
+        "time_to_first_token_ms": 1044.09,
+        "total_latency_ms": 6859.01,
+        "tokens_generated": 75,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"ticker\": \"MSFT\",\n\n  \"signal\": \"HOLD\",\n\n  \"confidence\": 0.75,\n\n  \"reasoning\": \"The current market conditions and MSFT's recent performance indicate a stable position without immediate growth potential.\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "json_03",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.03,
+        "time_to_first_token_ms": 1024.07,
+        "total_latency_ms": 9225.97,
+        "tokens_generated": 107,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"ticker\": \"NVDA\",\n\n  \"signal\": \"HOLD\",\n\n  \"confidence\": 0.65,\n\n  \"reasoning\": \"The current market conditions are uncertain with potential headwinds in the semiconductor industry due to global supply chain issues; however, NVDA has demonstrated resilience and a strong balance sheet that may allow it to navigate these challenges effectively.\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "json_04",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.15,
+        "time_to_first_token_ms": 990.39,
+        "total_latency_ms": 7519.48,
+        "tokens_generated": 86,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"ticker\": \"TSLA\",\n\n  \"signal\": \"HOLD\",\n\n  \"confidence\": 0.65,\n\n  \"reasoning\": \"The TSLA stock has shown resilience in the past but is currently experiencing volatility due to market speculation and regulatory news.\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "json_05",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 12.38,
+        "time_to_first_token_ms": 1288.63,
+        "total_latency_ms": 9521.17,
+        "tokens_generated": 102,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"ticker\": \"AMZN\",\n\n  \"signal\": \"HOLD\",\n\n  \"confidence\": 0.65,\n\n  \"reasoning\": \"The current market position of Amazon (AMZN) is stable with consistent growth in cloud services and e-commerce revenue streams; however, the increasing competition from other tech giants suggests a more cautious approach.\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "json_06",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 11.95,
+        "time_to_first_token_ms": 888.34,
+        "total_latency_ms": 8419.03,
+        "tokens_generated": 90,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"ticker\": \"GOOGL\",\n\n  \"signal\": \"HOLD\",\n\n  \"confidence\": 0.65,\n\n  \"reasoning\": \"While GOOGL has shown consistent growth over the past year and maintains a strong market position in cloud computing services, current industry headwinds suggest caution.\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "phi3:latest",
+      "prompt_id": "json_07",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 13.21,
+        "time_to_first_token_ms": 900.65,
+        "total_latency_ms": 6728.14,
+        "tokens_generated": 77,
+        "model": "phi3:latest"
+      },
+      "raw_output": "```json\n\n{\n\n  \"ticker\": \"META\",\n\n  \"signal\": \"HOLD\",\n\n  \"confidence\": 0.65,\n\n  \"reasoning\": \"The current market volatility and the company's strong fundamentals suggest a hold position for now.\"\n\n}\n\n```",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "reasoning_01",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.63,
+        "time_to_first_token_ms": 6309.64,
+        "total_latency_ms": 14398.59,
+        "tokens_generated": 159,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"answer\": \"0.05\",\n  \"reasoning_steps\": [\n    \"Let's call the price of the ball x.\",\n    \"The bat costs $1 more than the ball, so its price is x + 1.\",\n    \"Together they cost $1.10, so we can write the equation: x + (x + 1) = 1.10\",\n    \"Simplifying the equation, we get: 2x + 1 = 1.10\",\n    \"Subtracting 1 from both sides gives us: 2x = 0.10\",\n    \"Dividing by 2 on both sides gives us: x = 0.05\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "reasoning_02",
+      "category": "reasoning",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 18.14,
+        "time_to_first_token_ms": 2149.09,
+        "total_latency_ms": 11075.29,
+        "tokens_generated": 162,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"answer\": \"If it takes 5 machines 5 minutes to make 5 widgets, then 100 machines will take 100 times as long, or 500 minutes.\",\n  \"reasoning_steps\": [\n    \"If it takes 5 machines 5 minutes to make 5 widgets, then we can assume that each machine makes one widget per minute.\",\n    \"Therefore, if we have 100 machines, they will make 100 widgets in 100 minutes.\",\n    \"However, this is not the case, as the problem states that the same amount of time is required for 100 widgets. This means that the machines are not working at a constant rate, but rather at a rate proportional to the number of widgets being made.\"\n  ],\n  \"confidence\": 0.9",
+      "failure_reason": "Expecting ',' delimiter: line 8 column 20 (char 643)"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "reasoning_03",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.19,
+        "time_to_first_token_ms": 640.02,
+        "total_latency_ms": 3243.45,
+        "tokens_generated": 50,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\":\"9\",\"reasoning_steps\":[\"All but 9 of the 17 sheep died.\",\"There were originally 17 sheep, so if all but 9 died, then 9 must have remained.\"],\"confidence\":1.0}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "reasoning_04",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 18.45,
+        "time_to_first_token_ms": 2433.73,
+        "total_latency_ms": 5845.71,
+        "tokens_generated": 63,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\": \"Measure 1 liter from jug1 and 1 liter from jug2\", \"reasoning_steps\": [\"Measure 1 liter from jug1\", \"Pour 1 liter from jug1 into jug2\", \"Measure 1 liter from jug2\"], \"confidence\": 1.0}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "reasoning_05",
+      "category": "reasoning",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 18.79,
+        "time_to_first_token_ms": 1120.63,
+        "total_latency_ms": 6440.3,
+        "tokens_generated": 100,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"answer\": \"Switch B\",\n  \"reasoning_steps\": [\n    \"Turn on Switch A and observe the room.\",\n    \"If the bulb is on, then Switch A controls it. Otherwise, turn off Switch A and proceed to Step 2.\",\n    \"Turn on Switch B and observe the room.\",\n    \"If the bulb is now on, then Switch B controls it. If not, then Switch C controls it.\"\n  ],\n  \"confidence\": 0.9",
+      "failure_reason": "Expecting ',' delimiter: line 9 column 20 (char 361)"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "reasoning_06",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 18.81,
+        "time_to_first_token_ms": 702.37,
+        "total_latency_ms": 8141.68,
+        "tokens_generated": 140,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\":\"Average speed = Total distance / Total time = (120 + 180) / (2 + 3) = 300 / 5 = 60 km/h\",\"reasoning_steps\":[\"The train traveled a total of 300 km in 5 hours.\",\"To find the average speed, we add up the distances and divide by the time.\",\"We can also use the formula: Average speed = Total distance / Total time.\",\"In this case, the total distance is 120 + 180 = 300 km, and the total time is 2 + 3 = 5 hours.\",\"Therefore, the average speed is 60 km/h.\"],\"confidence\":0.9}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "reasoning_07",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.22,
+        "time_to_first_token_ms": 697.21,
+        "total_latency_ms": 4386.6,
+        "tokens_generated": 71,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\": \"42\", \"reasoning_steps\": [\"add 4 to get 10, add 6 to get 16, add 8 to get 24, add 10 to get 34, add 12 to get 46, but we need 42 so subtract 4\"], \"confidence\": 0.9}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "factual_01",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.79,
+        "time_to_first_token_ms": 1484.8,
+        "total_latency_ms": 2635.56,
+        "tokens_generated": 23,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\":\"Canberra\",\"is_certain\":true,\"sources_mentioned\":[],\"title\":\"\",\"type\":\"\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "factual_02",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.16,
+        "time_to_first_token_ms": 2415.25,
+        "total_latency_ms": 3559.8,
+        "tokens_generated": 22,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\": \"Albert Einstein\", \"is_certain\": false, \"sources_mentioned\": []}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "factual_03",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 18.54,
+        "time_to_first_token_ms": 2435.52,
+        "total_latency_ms": 5616.52,
+        "tokens_generated": 59,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"answer\": \"Ocean tides are primarily caused by the gravitational pull of the Moon and, to a lesser extent, the Sun.\",\n  \"is_certain\": false,\n  \"sources_mentioned\": [\n    \"The United States Geological Survey (USGS)\"\n  ]\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "factual_04",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.34,
+        "time_to_first_token_ms": 1263.32,
+        "total_latency_ms": 2283.62,
+        "tokens_generated": 20,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\": \"Jupiter\",\"is_certain\": true,\"sources_mentioned\": []}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "factual_05",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.01,
+        "time_to_first_token_ms": 2418.98,
+        "total_latency_ms": 3521.51,
+        "tokens_generated": 21,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\": \"Au\", \"is_certain\": true, \"sources_mentioned\": []}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "factual_06",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.43,
+        "time_to_first_token_ms": 540.18,
+        "total_latency_ms": 1760.69,
+        "tokens_generated": 24,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\":\"Mount Everest\",\"is_certain\":true,\"sources_mentioned\":[],\"title\":\"FactualAnswer\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "factual_07",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.82,
+        "time_to_first_token_ms": 625.29,
+        "total_latency_ms": 2030.34,
+        "tokens_generated": 28,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"answer\": \"China\", \"is_certain\": true, \"sources_mentioned\": [\"World Bank\", \"United Nations\"]}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "code_01",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 18.86,
+        "time_to_first_token_ms": 3100.53,
+        "total_latency_ms": 5696.42,
+        "tokens_generated": 49,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": false,\n  \"severity\": \"none\",\n  \"issues\": [\n    \"Division by zero error\"\n  ],\n  \"suggested_fix\": \"Check for division by zero before performing the operation\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "code_02",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.32,
+        "time_to_first_token_ms": 3087.43,
+        "total_latency_ms": 4432.58,
+        "tokens_generated": 26,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"has_bugs\": true,\"severity\":\"high\",\"issues\":[\"out of range index\"],\"suggested_fix\":\"check bounds\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "code_03",
+      "category": "code",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 19.36,
+        "time_to_first_token_ms": 964.05,
+        "total_latency_ms": 3597.1,
+        "tokens_generated": 51,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": false,\n  \"severity\": \"none\",\n  \"issues\": [\n    \"Password is too simple\"\n  ],\n  \"suggested_fix\": \"Use a passphrase with uppercase letters, numbers, and special characters\"",
+      "failure_reason": "Expecting ',' delimiter: line 7 column 94 (char 186)"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "code_04",
+      "category": "code",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 18.76,
+        "time_to_first_token_ms": 2683.96,
+        "total_latency_ms": 5347.42,
+        "tokens_generated": 50,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"none\",\n  \"issues\": [\n    \"Code review is not necessary for this trivial piece of code\"\n  ],\n  \"suggested_fix\": \"No suggested fix needed\"",
+      "failure_reason": "Expecting ',' delimiter: line 7 column 45 (char 173)"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "code_05",
+      "category": "code",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 18.79,
+        "time_to_first_token_ms": 2709.7,
+        "total_latency_ms": 5317.39,
+        "tokens_generated": 49,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": false,\n  \"severity\": null,\n  \"issues\": [\n    \"SQL injection vulnerability\"\n  ],\n  \"suggested_fix\": \"Use parameterized queries or prepared statements to prevent SQL injection.\"\n}",
+      "failure_reason": "1 validation error for CodeReview\nseverity\n  Input should be 'low', 'medium', 'high' or 'none' [type=literal_error, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/literal_error"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "code_06",
+      "category": "code",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 19.16,
+        "time_to_first_token_ms": 1884.18,
+        "total_latency_ms": 3606.55,
+        "tokens_generated": 33,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": false,\n  \"severity\": null,\n  \"issues\": [],\n  \"suggested_fix\": \"No suggested fix provided\"",
+      "failure_reason": "Expecting ',' delimiter: line 5 column 47 (char 105)"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "code_07",
+      "category": "code",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 19.62,
+        "time_to_first_token_ms": 938.08,
+        "total_latency_ms": 2461.09,
+        "tokens_generated": 30,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"has_bugs\": false,\n  \"severity\": null,\n  \"issues\": [],\n  \"suggested_fix\": null\n}",
+      "failure_reason": "2 validation errors for CodeReview\nseverity\n  Input should be 'low', 'medium', 'high' or 'none' [type=literal_error, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/literal_error\nsuggested_fix\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "summary_01",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.0,
+        "time_to_first_token_ms": 2975.43,
+        "total_latency_ms": 8711.41,
+        "tokens_generated": 109,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"summary\": \"Artificial Intelligence has rapidly evolved over the last decade.\", \"key_points\": [\"Improvements in computing power\", \"Larger datasets\", \"Advances in neural network architectures\"], \"sentiment\": \"positive\", \"key_points\": [\"Image recognition\", \"Language understanding\", \"Decision-making\"], \"sentiment\": \"positive\", \"key_points\": [\"Healthcare\", \"Finance\", \"Transportation\", \"Education\"], \"sentiment\": \"positive\", \"required\": [\"summary\", \"key_points\", \"sentiment\"]}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "summary_02",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.22,
+        "time_to_first_token_ms": 1102.24,
+        "total_latency_ms": 5001.04,
+        "tokens_generated": 75,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"summary\": \"Climate change refers to long-term shifts in temperatures and weather patterns.\", \"key_points\": [\"Human activities, particularly the burning of fossil fuels\", \"have increased greenhouse gas concentrations in the atmosphere\"], \"sentiment\": \"positive\", \"key_points\": [\"Rising temperatures contribute to extreme weather events\", \"melting glaciers\", \"sea-level rise\"]}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "summary_03",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.05,
+        "time_to_first_token_ms": 963.13,
+        "total_latency_ms": 6369.03,
+        "tokens_generated": 103,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"summary\": \"The internet began as a research project connecting computers across institutions. Over time it expanded into a global network supporting communication, commerce, entertainment, and education. Today billions of people rely on internet services daily, making cybersecurity and digital literacy increasingly important.\", \"key_points\": [\"The internet began as a research project\", \"connecting computers across institutions\", \"expanding into a global network\", \"supporting various activities\", \"billions of people rely on it daily\"], \"sentiment\": \"positive\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "summary_04",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.39,
+        "time_to_first_token_ms": 846.98,
+        "total_latency_ms": 2956.78,
+        "tokens_generated": 41,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"summary\": \"Space exploration has led to numerous scientific discoveries and technological innovations.\", \"key_points\": [\"Satellites support navigation\", \"communication\", \"weather forecasting\"], \"sentiment\": \"positive\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "summary_05",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.39,
+        "time_to_first_token_ms": 833.7,
+        "total_latency_ms": 3874.86,
+        "tokens_generated": 59,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"summary\": \"Regular physical exercise improves cardiovascular health, strengthens muscles, supports mental well-being, and reduces the risk of chronic diseases.\", \"key_points\": [\"Experts recommend combining aerobic activity\", \"strength training\", \"and flexibility exercises for overall fitness.\"], \"sentiment\": \"positive\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "summary_06",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.43,
+        "time_to_first_token_ms": 812.14,
+        "total_latency_ms": 3643.95,
+        "tokens_generated": 55,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"summary\": \"Data science combines statistics, programming, and domain expertise to extract insights from data.\", \"key_points\": [\"Organizations use data science for forecasting\", \"optimization\", \"recommendation systems\", \"and decision support\"], \"sentiment\": \"positive\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "summary_07",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.52,
+        "time_to_first_token_ms": 843.22,
+        "total_latency_ms": 2931.66,
+        "tokens_generated": 41,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"summary\": \"Collaborative development has produced many widely used technologies\", \"key_points\": [\"operating systems\", \"databases\", \"machine learning frameworks\"], \"sentiment\": \"positive\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "creative_01",
+      "category": "creative",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 19.0,
+        "time_to_first_token_ms": 1829.65,
+        "total_latency_ms": 8553.04,
+        "tokens_generated": 128,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"content\": \"Europa's moon, orbiting Jupiter, was home to the floating city of New Atlantis. A marvel of human ingenuity, it floated serenely above the gas giant's turbulent clouds. The city's inhabitants lived in harmony with the planet's powerful magnetic field, harnessing its energy to sustain their own ecosystem. As the sun set on Europa's icy surface, New Atlantis twinkled like a diamond against the starry sky. Its people gazed up at Jupiter, grateful for the celestial wonder that cradled their home, and whispered secrets to the wind that carried them away into the cosmos.\"",
+      "failure_reason": "Expecting ',' delimiter: line 2 column 587 (char 588)"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "creative_02",
+      "category": "creative",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 19.62,
+        "time_to_first_token_ms": 944.47,
+        "total_latency_ms": 5525.46,
+        "tokens_generated": 90,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"title\": \"The Lost Tomes of Eldrador\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"content\": {\n      \"title\": \"Content\",\n      \"type\": \"string\"\n    },\n    \"word_count\": {\n      \"title\": \"Word Count\",\n      \"type\": \"integer\"\n    }\n  },\n  \"required\": [\n    \"content\",\n    \"word_count\"\n  ]\n}",
+      "failure_reason": "2 validation errors for CreativeOutput\ncontent\n  Field required [type=missing, input_value={'title': 'The Lost Tomes...content', 'word_count']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nword_count\n  Field required [type=missing, input_value={'title': 'The Lost Tomes...content', 'word_count']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "creative_03",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.99,
+        "time_to_first_token_ms": 813.99,
+        "total_latency_ms": 2504.81,
+        "tokens_generated": 34,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"content\": \"The procrastinator is a ship without anchor, drifting aimlessly on the sea of tasks.\",\n  \"word_count\": 19\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "creative_04",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.99,
+        "time_to_first_token_ms": 1852.69,
+        "total_latency_ms": 2902.74,
+        "tokens_generated": 21,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"content\": \"As you prepare, lead you to success.\", \"word_count\": 10}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "creative_05",
+      "category": "creative",
+      "succeeded": false,
+      "metrics": {
+        "tokens_per_second": 19.56,
+        "time_to_first_token_ms": 943.33,
+        "total_latency_ms": 5020.09,
+        "tokens_generated": 80,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"title\":\"CreativeOutput\",\"properties\":{\"content\":\"Detective Jameson sat at his desk, staring at the cryptic message in front of him. It read: 'The answer lies with the one who wears two faces.' He had been investigating a string of mysterious occurrences for weeks, and this latest clue was his best lead yet.\",\"word_count\":42,\"required\":[\"content\",\"word_count\"]}",
+      "failure_reason": "Expecting ',' delimiter: line 1 column 365 (char 364)"
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "creative_06",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.25,
+        "time_to_first_token_ms": 927.85,
+        "total_latency_ms": 9653.94,
+        "tokens_generated": 168,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"content\": \"A conversation about the past, how robots view it, and what we can learn from each other.\",\n  \"word_count\": 46,\n  \"_extra\": {\n    \"dialogue\": [\n      \"Robot: Greetings, historian. I've studied your work on ancient civilizations.\",\n      \"Historian: Ah, a robot with an interest in history! What would you like to know?\",\n      \"Robot: I'm curious about the evolution of human societies and how they impact our own existence.\",\n      \"Historian: That's a fascinating topic. The rise and fall of empires can teach us valuable lessons about cooperation and conflict.\",\n      \"Robot: Indeed, I've analyzed numerous datasets on this subject. However, I'd like to hear your perspective as a historian.\"\n    ]\n  }\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "creative_07",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.79,
+        "time_to_first_token_ms": 940.82,
+        "total_latency_ms": 3005.81,
+        "tokens_generated": 41,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"content\": \"A vibrant display of warm hues across the horizon, gradually deepening into soft pastel shades as day succumbs to night.\",\n  \"word_count\": 23\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "json_01",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.04,
+        "time_to_first_token_ms": 2060.3,
+        "total_latency_ms": 6668.23,
+        "tokens_generated": 88,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"ticker\": \"AAPL\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"AAPL has shown significant growth in recent quarters, with revenue increasing by 11% year-over-year. The company's strong brand and innovative products have driven this growth. Additionally, the current valuation is slightly below its historical average, making it an attractive entry point for investors.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "json_02",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.56,
+        "time_to_first_token_ms": 955.62,
+        "total_latency_ms": 2896.5,
+        "tokens_generated": 38,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"ticker\": \"MSFT\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.9,\n  \"reasoning\": \"Strong earnings growth expected\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "json_03",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.3,
+        "time_to_first_token_ms": 625.19,
+        "total_latency_ms": 4768.42,
+        "tokens_generated": 80,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"ticker\": \"NVDA\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Strong quarterly earnings report with revenue growth of 32% YoY, driven by increasing demand for NVIDIA's graphics and AI processing solutions. The company's guidance for the next quarter is also positive, indicating a strong outlook for the business.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "json_04",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.5,
+        "time_to_first_token_ms": 619.95,
+        "total_latency_ms": 2970.9,
+        "tokens_generated": 46,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\"ticker\":\"TSLA\",\"signal\":\"BUY\",\"confidence\":0.85,\"reasoning\":\"Positive earnings surprise, strong revenue growth, and increasing investor confidence in Elon Musk's leadership make this a compelling buying opportunity.\"}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "json_05",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.51,
+        "time_to_first_token_ms": 619.48,
+        "total_latency_ms": 3436.95,
+        "tokens_generated": 55,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"ticker\": \"AMZN\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Strong earnings growth, expanding cloud business, and increasing market share in e-commerce make Amazon an attractive investment opportunity.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "json_06",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.41,
+        "time_to_first_token_ms": 628.22,
+        "total_latency_ms": 3667.23,
+        "tokens_generated": 59,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"ticker\": \"GOOGL\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Strong earnings growth, increasing revenue, and a dominant market position in the tech industry make GOOGL an attractive investment opportunity.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "llama3.2:latest",
+      "prompt_id": "json_07",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 19.28,
+        "time_to_first_token_ms": 627.49,
+        "total_latency_ms": 4877.96,
+        "tokens_generated": 82,
+        "model": "llama3.2:latest"
+      },
+      "raw_output": "{\n  \"ticker\": \"META\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Strong Q2 earnings beat, with revenue growth of 29% YoY, driven by continued strength in the Metaverse segment. The company's guidance for FY23 is optimistic, and the stock has shown a strong correlation with the broader tech sector.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "reasoning_01",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 28.1,
+        "time_to_first_token_ms": 5626.68,
+        "total_latency_ms": 12095.4,
+        "tokens_generated": 182,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"The ball costs $0.05.\",\n  \"reasoning_steps\": [\n    \"Let's denote the cost of the ball as x and the cost of the bat as y. We have two equations: y = x + 1 (since the bat costs more than the ball by $1) and x + y = 1.10 (total cost).\",\n    \"Substituting the first equation into the second, we get x + (x + 1) = 1.10.\",\n    \"Simplifying this gives us 2x + 1 = 1.10, which further simplifies to 2x = 0.10 and finally x = 0.05.\",\n    \"Therefore, the ball costs $0.05.\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "reasoning_02",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.7,
+        "time_to_first_token_ms": 716.11,
+        "total_latency_ms": 6240.45,
+        "tokens_generated": 137,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"100 minutes\",\n  \"reasoning_steps\": [\n    \"Given: 5 machines in 5 minutes produce 5 widgets.\",\n    \"This means each machine produces 1 widget in 5 minutes (5 widgets / 5 machines = 1 widget per machine).\",\n    \"If we have 100 machines working simultaneously, they can each produce one widget in the same amount of time as before (5 minutes), regardless of the number of machines.\",\n    \"Therefore, 100 machines will also take 5 minutes to make 100 widgets.\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "reasoning_03",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.68,
+        "time_to_first_token_ms": 606.05,
+        "total_latency_ms": 3093.63,
+        "tokens_generated": 63,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"9\",\n  \"reasoning_steps\": [\n    \"The farmer initially had 17 sheep.\",\n    \"All but 9 died, meaning all except 9 survived.\",\n    \"Therefore, 9 sheep remain.\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "reasoning_04",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.87,
+        "time_to_first_token_ms": 656.25,
+        "total_latency_ms": 11456.22,
+        "tokens_generated": 263,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"First, fill the 5-liter jug to the top. Then, pour from the 5-liter jug into the 3-liter jug until the 3-liter jug is full. You will have exactly 2 liters left in the 5-liter jug. Empty the 3-liter jug. Pour the remaining 2 liters from the 5-liter jug into the 3-liter jug. Finally, fill the 5-liter jug to the top again. Fill the 3-liter jug to the top from the 5-liter jug, which will leave exactly 4 liters in the 5-liter jug.\",\n  \"reasoning_steps\": [\n    \"Fill the 5-liter jug.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until it's full (2 liters remain in the 5-liter jug).\",\n    \"Empty the 3-liter jug.\",\n    \"Pour the remaining 2 liters from the 5-liter jug into the 3-liter jug.\",\n    \"Fill the 5-liter jug to the top again.\",\n    \"Pour from the 5-liter jug into the 3-liter jug until it's full (leaving exactly 4 liters in the 5-liter jug).\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "reasoning_05",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.02,
+        "time_to_first_token_ms": 653.03,
+        "total_latency_ms": 8086.91,
+        "tokens_generated": 184,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"First turn on all three switches for about a minute, then turn off 'switch A' and leave them like that. Enter the room and check the bulb. The bulb will be warm if 'switch B' was turned on (since it was on for a long time), and cool if either of the other two switches were used to control the bulb.\",\n  \"reasoning_steps\": [\n    \"Turn all three switches on.\",\n    \"Wait for about a minute, then turn off 'Switch A' and leave 'Switch B' and 'Switch C' on.\",\n    \"Enter the room and check the bulb.\",\n    \"The bulb will be warm if 'Switch B' was turned on (since it was on for a long time), and cool if either of the other two switches were used to control the bulb.\"\n  ],\n  \"confidence\": 1.0\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "reasoning_06",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.61,
+        "time_to_first_token_ms": 710.38,
+        "total_latency_ms": 4739.17,
+        "tokens_generated": 101,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"90 km/h\",\n  \"reasoning_steps\": [\n    \"Total distance traveled = 120 km + 180 km = 300 km.\",\n    \"Total time taken = 2 hours + 3 hours = 5 hours.\",\n    \"Average speed = Total distance / Total time = 300 km / 5 hours = 60 km/h.\"\n  ],\n  \"confidence\": 0.95\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "reasoning_07",
+      "category": "reasoning",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.59,
+        "time_to_first_token_ms": 713.23,
+        "total_latency_ms": 5580.07,
+        "tokens_generated": 121,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"38\",\n  \"reasoning_steps\": [\n    \"The differences between consecutive terms are increasing by 2: 4 (6-2), 6 (12-6), 8 (20-12), and 10 (30-20).\",\n    \"Following this pattern, the next difference should be 12.\",\n    \"Therefore, the next number is 30 + 12 = 42 - 4 = 38.\"\n  ],\n  \"confidence\": 0.95\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "factual_01",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 14.81,
+        "time_to_first_token_ms": 1411.21,
+        "total_latency_ms": 2463.94,
+        "tokens_generated": 27,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"Canberra\",\n  \"is_certain\": true,\n  \"sources_mentioned\": []\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "factual_02",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.57,
+        "time_to_first_token_ms": 511.54,
+        "total_latency_ms": 1739.46,
+        "tokens_generated": 32,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"Albert Einstein proposed the theory of relativity.\",\n  \"is_certain\": true,\n  \"sources_mentioned\": []\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "factual_03",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.26,
+        "time_to_first_token_ms": 506.27,
+        "total_latency_ms": 2371.68,
+        "tokens_generated": 48,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"Ocean tides on Earth are primarily caused by the gravitational pull of the Moon and, to a lesser extent, the Sun.\",\n  \"is_certain\": true,\n  \"sources_mentioned\": []\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "factual_04",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.45,
+        "time_to_first_token_ms": 512.36,
+        "total_latency_ms": 1510.55,
+        "tokens_generated": 26,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"Jupiter\",\n  \"is_certain\": true,\n  \"sources_mentioned\": []\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "factual_05",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.26,
+        "time_to_first_token_ms": 503.32,
+        "total_latency_ms": 1454.68,
+        "tokens_generated": 25,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"Au\",\n  \"is_certain\": true,\n  \"sources_mentioned\": []\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "factual_06",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.84,
+        "time_to_first_token_ms": 524.73,
+        "total_latency_ms": 2250.6,
+        "tokens_generated": 44,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"Mount Everest\",\n  \"is_certain\": true,\n  \"sources_mentioned\": [\n    \"National Geographic\",\n    \"United States Geological Survey (USGS)\"\n  ]\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "factual_07",
+      "category": "factual",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 22.26,
+        "time_to_first_token_ms": 605.95,
+        "total_latency_ms": 1563.2,
+        "tokens_generated": 25,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"answer\": \"China\",\n  \"is_certain\": false,\n  \"sources_mentioned\": []\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "code_01",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 15.93,
+        "time_to_first_token_ms": 2240.47,
+        "total_latency_ms": 4648.42,
+        "tokens_generated": 60,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\"Division by zero is not handled\", \"No input validation\"],\n  \"suggested_fix\": \"Add a check for b != 0 and raise an exception or return an error message\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "code_02",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.06,
+        "time_to_first_token_ms": 596.82,
+        "total_latency_ms": 2497.86,
+        "tokens_generated": 48,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\"Index out of range\"],\n  \"suggested_fix\": \"Remove the index 5 from the list to avoid the IndexError\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "code_03",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.61,
+        "time_to_first_token_ms": 515.3,
+        "total_latency_ms": 2552.15,
+        "tokens_generated": 51,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"low\",\n  \"issues\": [\"The password is hard-coded and insecure\"],\n  \"suggested_fix\": \"Use environment variables or a configuration file to store the password securely\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "code_04",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.95,
+        "time_to_first_token_ms": 523.8,
+        "total_latency_ms": 2457.11,
+        "tokens_generated": 49,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"low\",\n  \"issues\": [\"Infinite loop\"],\n  \"suggested_fix\": \"Remove the infinite loop by adding a condition to break out of the loop\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "code_05",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.22,
+        "time_to_first_token_ms": 610.12,
+        "total_latency_ms": 2717.93,
+        "tokens_generated": 53,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\"SQL injection vulnerability\", \"incomplete input validation\"],\n  \"suggested_fix\": \"Use parameterized queries to prevent SQL injection and validate user inputs\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "code_06",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.05,
+        "time_to_first_token_ms": 510.02,
+        "total_latency_ms": 3093.51,
+        "tokens_generated": 65,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"low\",\n  \"issues\": [\"File may not be found\", \"No exception handling for file opening\"],\n  \"suggested_fix\": \"Use try-except block to handle potential errors and add a check for the existence of 'file.txt'\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "code_07",
+      "category": "code",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.09,
+        "time_to_first_token_ms": 490.9,
+        "total_latency_ms": 3360.92,
+        "tokens_generated": 72,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"has_bugs\": true,\n  \"severity\": \"high\",\n  \"issues\": [\"The function does not validate the user input which can lead to security vulnerabilities if used in a real application.\"],\n  \"suggested_fix\": \"Add validation for user and password inputs, such as checking against a database of known users and passwords.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "summary_01",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 18.84,
+        "time_to_first_token_ms": 2864.83,
+        "total_latency_ms": 9183.07,
+        "tokens_generated": 153,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"summary\": \"Artificial Intelligence has significantly advanced over the past decade through improvements in computing power, larger datasets, and neural network architectures. It is now applied in healthcare, finance, transportation, and education. However, issues like privacy concerns, bias, transparency, and job displacement persist.\",\n  \"key_points\": [\n    \"Rapid evolution of AI\",\n    \"Tasks such as image recognition, language understanding, and decision-making are performed by AI systems\",\n    \"Widespread use in healthcare, finance, transportation, and education\",\n    \"Concerns about privacy, bias, transparency, and job displacement remain\",\n    \"Governments and organizations debate regulations to balance innovation with responsible deployment\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "summary_02",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 22.27,
+        "time_to_first_token_ms": 1074.13,
+        "total_latency_ms": 5688.53,
+        "tokens_generated": 114,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"summary\": \"Climate change involves long-term temperature shifts leading to extreme weather, ice melt, and sea level rise due to increased greenhouse gases from human activities like fossil fuel burning. Solutions include reducing emissions and promoting renewable energy.\",\n  \"key_points\": [\n    \"Human activities increase greenhouse gas concentrations\",\n    \"Rising temperatures cause extreme weather events\",\n    \"Melting glaciers contribute to sea-level rise\",\n    \"Scientists recommend emission reduction and renewable investment\",\n    \"Climate change impacts require global action\"\n  ],\n  \"sentiment\": \"negative\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "summary_03",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 22.2,
+        "time_to_first_token_ms": 941.83,
+        "total_latency_ms": 4279.6,
+        "tokens_generated": 83,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"summary\": \"The evolution from a research tool to a ubiquitous platform for various activities like communication, commerce, entertainment, and education.\",\n  \"key_points\": [\n    \"Began as a research project\",\n    \"Expanded into global network\",\n    \"Billionaires rely on internet daily\",\n    \"Cybersecurity and digital literacy are important\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "summary_04",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 22.78,
+        "time_to_first_token_ms": 791.78,
+        "total_latency_ms": 4248.31,
+        "tokens_generated": 86,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"summary\": \"Space exploration has resulted in significant scientific advancements and technological developments, including improved navigation, communication systems, and enhanced knowledge about space.\",\n  \"key_points\": [\n    \"Improved navigation\",\n    \"Enhanced communication systems\",\n    \"Increased understanding of the universe\",\n    \"Inspiring future generations\",\n    \"Continued missions to Moon and Mars\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "summary_05",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 22.77,
+        "time_to_first_token_ms": 786.26,
+        "total_latency_ms": 3611.34,
+        "tokens_generated": 71,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"summary\": \"Physical exercise benefits cardiovascular health, muscle strength, mental wellness, and prevents chronic conditions.\",\n  \"key_points\": [\n    \"Improves cardiovascular health\",\n    \"Strengthens muscles\",\n    \"Supports mental well-being\",\n    \"Reduces risk of chronic diseases\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "summary_06",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.16,
+        "time_to_first_token_ms": 785.9,
+        "total_latency_ms": 5957.82,
+        "tokens_generated": 127,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"summary\": \"Data science integrates statistics, programming, and domain knowledge to derive actionable insights from datasets. It's utilized in areas like forecasting, optimization, and decision-making. Key aspects include effective communication alongside technical skills.\",\n  \"key_points\": [\n    \"Combines statistics, programming, and domain expertise\",\n    \"Used for forecasting, optimization, recommendation systems, and decision support\",\n    \"Effective communication is as important as technical analysis\",\n    \"Utilized by organizations to gain insights from data\",\n    \"Includes areas like forecasting, optimization, and decision-making\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "summary_07",
+      "category": "summarization",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 22.95,
+        "time_to_first_token_ms": 769.18,
+        "total_latency_ms": 4251.74,
+        "tokens_generated": 87,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"summary\": \"Open-source software enables inspection, modification, and distribution of source code through collaborative development, resulting in numerous widely-used technologies such as operating systems, databases, and machine learning frameworks.\",\n  \"key_points\": [\n    \"Inspection\",\n    \"Modification\",\n    \"Distribution\",\n    \"Collaborative Development\",\n    \"Widely Used Technologies\"\n  ],\n  \"sentiment\": \"positive\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "creative_01",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 21.66,
+        "time_to_first_token_ms": 1295.93,
+        "total_latency_ms": 5050.29,
+        "tokens_generated": 96,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"content\": \"In the void where sunlight never touched, a colossal metropolis drifted like a mirage. Cities of glass and steel stretched towards unseen stars, their lights flickering against the crimson backdrop of Jupiter's atmosphere. Engineers whispered of gravity manipulation, yet no one dared venture beyond the safety of their floating citadels. Here, amidst the eternal night, life thrived in defiance of cosmic laws.\",\n  \"word_count\": 102\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "creative_02",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 25.12,
+        "time_to_first_token_ms": 539.42,
+        "total_latency_ms": 5097.81,
+        "tokens_generated": 117,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"content\": \"In the heart of an ancient city, there lay a forgotten library, its towering stone walls shrouded in shadows and whispers. The librarian, an old man with eyes like polished stones, kept the place alive by himself. One stormy night, a young adventurer stumbled upon the library's hidden entrance. As he delved deeper into the labyrinthine halls, he discovered scrolls of forgotten magic and tales of mythical beings. Each discovery brought him closer to unlocking secrets that could change his world forever.\",\n  \"word_count\": 218\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "creative_03",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.35,
+        "time_to_first_token_ms": 510.86,
+        "total_latency_ms": 2119.83,
+        "tokens_generated": 42,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"content\": \"Procrastination is like a lazy river that meanders through the garden of to-do lists, never quite reaching its destination.\",\n  \"word_count\": 32\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "creative_04",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.95,
+        "time_to_first_token_ms": 524.06,
+        "total_latency_ms": 5149.88,
+        "tokens_generated": 118,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"content\": \"Dear aspiring professional, you are standing at the threshold of an incredible journey where your hard work and dedication will be celebrated. Each challenge faced is a stepping stone towards achieving your goals. Remember, success is not just about reaching the top but also about the steps taken to get there. Keep pushing yourself beyond limits, stay curious, and never lose sight of why you started this path in the first place. You are capable of more than you think possible, so believe in your potential and keep moving forward.\",\n  \"word_count\": 204\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "creative_05",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.58,
+        "time_to_first_token_ms": 506.1,
+        "total_latency_ms": 10528.58,
+        "tokens_generated": 249,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"content\": \"In the quaint village of Willowbrook, whispers began to circulate about a mysterious figure known only as 'The Shadow.' Every evening, people would see a dark silhouette moving through the streets, leaving no footprints behind. One night, young Alice, who had recently moved to Willowbrook, decided to investigate. She followed The Shadow into an abandoned warehouse on the outskirts of town.\\n\\nInside, she found nothing but dusty shelves and old boxes. Exhausted from her search, Alice returned home, only to notice that her front door was slightly ajar when she arrived. Heart pounding, she cautiously entered and discovered her family's wedding photo album missing. Panicked, she realized the shadowy figure must have been The Shadow all along—her estranged stepfather who had disappeared years ago.\\n\\nBut as Alice searched for clues, she found an old photograph of herself from childhood, taken in the very warehouse where she had encountered The Shadow. Suddenly understanding dawned: her stepfather had been following her to find this photo and piece together his past with hers. He had not vanished but was now seeking redemption by helping Alice uncover their shared history.\",\n  \"word_count\": 239\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "creative_06",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.69,
+        "time_to_first_token_ms": 485.55,
+        "total_latency_ms": 11471.98,
+        "tokens_generated": 274,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"content\": \"Historian: Excuse me, I believe you have the wrong date on your calendar. It's actually February 14th today.\\nRobot: Ah, thank you for bringing that to my attention. My system was indeed displaying an incorrect date. Please forgive this oversight. How can I assist you further?\\nHistorian: Well, I'm here to discuss a significant event from the Renaissance period. Could you perhaps provide some insights on advancements in technology during that era?\\nRobot: Certainly. During the Renaissance, there were notable developments such as improvements in printing techniques, which led to more widespread dissemination of knowledge and ideas. Also, advancements in navigation tools like the astrolabe facilitated maritime exploration and trade routes.\\nHistorian: That's fascinating! And what about innovations in medicine? Were there any breakthroughs during that time?\\nRobot: Yes, indeed. The Renaissance saw significant progress in medical science with contributions from figures like Andreas Vesalius who published 'De humani corporis fabrica' (On the Fabric of the Human Body), which provided detailed anatomical illustrations based on dissections.\\nHistorian: That's a great point. It seems every field was advancing during that period. Thank you for your help, I feel more informed now.\",\n  \"word_count\": 183\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "creative_07",
+      "category": "creative",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 24.61,
+        "time_to_first_token_ms": 582.12,
+        "total_latency_ms": 4600.94,
+        "tokens_generated": 103,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"content\": \"As light filters through layers of clouds, hues blend into one another creating a gradient effect on the horizon. Shadows elongate as the day wanes, their edges blurred by this interplay of colors. Occasional bursts of color appear, ephemeral and transient, before blending back into the background. The scene is framed by outlines of trees and buildings, each silhouette distinct yet part of a larger narrative painted across the landscape.\",\n  \"word_count\": 159\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "json_01",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 16.36,
+        "time_to_first_token_ms": 2004.65,
+        "total_latency_ms": 4180.05,
+        "tokens_generated": 55,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"ticker\": \"AAPL\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Apple has been performing well with strong revenue growth and is expected to continue its momentum in the upcoming quarter.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "json_02",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.31,
+        "time_to_first_token_ms": 601.49,
+        "total_latency_ms": 3214.6,
+        "tokens_generated": 65,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"ticker\": \"MSFT\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The company has shown strong growth in recent quarters, with increasing revenue and profit margins. Additionally, the stock is undervalued compared to its historical average.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "json_03",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.52,
+        "time_to_first_token_ms": 599.0,
+        "total_latency_ms": 2649.51,
+        "tokens_generated": 52,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"ticker\": \"NVDA\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Recent earnings surpassed expectations, with strong growth in R&D investments leading to promising pipeline developments.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "json_04",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.27,
+        "time_to_first_token_ms": 606.11,
+        "total_latency_ms": 3144.99,
+        "tokens_generated": 63,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"ticker\": \"TSLA\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Tesla continues to outperform expectations with strong Q4 earnings and robust delivery numbers. The stock is trading at a discount to its intrinsic value.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "json_05",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.39,
+        "time_to_first_token_ms": 607.27,
+        "total_latency_ms": 3071.72,
+        "tokens_generated": 62,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"ticker\": \"AMZN\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Amazon has shown strong growth in its cloud computing services (AWS) and is expected to continue expanding into new markets such as healthcare and entertainment.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "json_06",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.33,
+        "time_to_first_token_ms": 606.73,
+        "total_latency_ms": 3048.37,
+        "tokens_generated": 61,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"ticker\": \"GOOGL\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The company has shown strong growth in recent quarters with increasing revenue and profitability. The stock is undervalued compared to its peers.\"\n}",
+      "failure_reason": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "prompt_id": "json_07",
+      "category": "json_structured",
+      "succeeded": true,
+      "metrics": {
+        "tokens_per_second": 23.49,
+        "time_to_first_token_ms": 586.02,
+        "total_latency_ms": 2877.3,
+        "tokens_generated": 58,
+        "model": "qwen2.5:3b"
+      },
+      "raw_output": "{\n  \"ticker\": \"META\",\n  \"signal\": \"BUY\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"Meta's recent earnings beat expectations significantly and they are investing heavily in AR/VR technology which is expected to drive future growth.\"\n}",
+      "failure_reason": null
+    }
+  ]
+}

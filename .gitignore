@@ -1,0 +1,46 @@
+# Virtual environments
+
+.venv/
+venv/
+
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+
+.pytest_cache/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+logs/*.jsonl
+
+# Environment
+
+.env
+
+# Build artifacts
+
+dist/
+build/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Temporary files
+
+*.tmp
