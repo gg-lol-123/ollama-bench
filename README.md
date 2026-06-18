@@ -1,24 +1,21 @@
 # Local LLM Assistant & Benchmark Framework
 
-A local AI assistant and LLM benchmarking framework built with FastAPI, Ollama, and Pydantic for evaluating inference performance, structured output reliability, and model quality.
+An offline AI assistant and local LLM benchmarking framework built with FastAPI, Ollama, and Pydantic for evaluating inference performance, structured output reliability, and model quality.
 
 ---
 
-## Overview
+## Why This Project?
 
-This project provides both an offline local AI assistant and a benchmarking framework for evaluating Small Language Models (SLMs) running through Ollama on consumer hardware.
+Most local LLM projects focus only on inference. This project combines:
 
-The framework evaluates:
+- Offline AI assistant functionality
+- Structured JSON generation
+- Schema validation with Pydantic
+- Automatic retry and graceful failure handling
+- Benchmarking and model comparison
+- Temperature sensitivity analysis
 
-* Tokens per second (TPS)
-* Time to First Token (TTFT)
-* Total response latency
-* Structured JSON output compliance
-* Retry-based reliability improvements
-* Temperature sensitivity
-* Cross-model comparison
-
-The system enforces deterministic structured outputs using Pydantic schemas and automatically retries invalid generations before failing gracefully.
+The goal is to evaluate whether small local language models can be used reliably in real-world applications while measuring performance and output quality on consumer hardware.
 
 ---
 
