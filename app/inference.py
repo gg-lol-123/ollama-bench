@@ -113,6 +113,72 @@ Original task:
             raw_output=attempt_2["raw_output"],
             succeeded=False,
         )
+    async def chat(
+        self,
+        message: str,
+        model: str,
+        temperature: float | None = None,
+    ):
+        if temperature is None:
+            temperature = settings.default_temperature
+
+        start_time = time.perf_counter()
+
+        first_token_time = None
+        final_chunk = None
+
+        collected_text = []
+
+        async with httpx.AsyncClient(
+            timeout=settings.request_timeout_seconds
+        ) as client:
+
+            async with client.stream(
+                "POST",
+                f"{self.base_url}/api/generate",
+                json={
+                    "model": model,
+                    "prompt": message,
+                    "stream": True,
+                    "options": {
+                        "temperature": temperature
+                    },
+                },
+            ) as response:
+                async for line in response.aiter_lines():
+                    if not line:
+                        continue
+                    chunk = json.loads(line)
+                    if first_token_time is None:
+                        first_token_time = time.perf_counter()
+                    if "response" in chunk:
+                        collected_text.append(chunk["response"])
+                    if chunk.get("done", False):
+                        final_chunk = chunk
+
+        end_time = time.perf_counter()
+
+        response_text = "".join(collected_text).strip()
+
+        total_latency_ms = (end_time - start_time) * 1000
+
+        tokens_generated = 0
+
+        if final_chunk:
+            tokens_generated = final_chunk.get(
+                "eval_count",
+                0,
+            )
+
+        return {
+            "response": response_text,
+            "model": model,
+            "tokens_generated": tokens_generated,
+            "latency_ms": round(
+                total_latency_ms,
+                2,
+            ),
+        }
 
     async def _single_attempt(
         self,

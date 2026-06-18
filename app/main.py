@@ -14,6 +14,8 @@ from app.schemas import (
     SummarizedText,
     CreativeOutput,
     StockAnalysis,
+    ChatRequest,
+    ChatResponse,
 )
 
 app = FastAPI(
@@ -114,6 +116,22 @@ async def benchmark(request: BenchmarkRequest):
     )
 
     return results
+
+
+@app.post(
+    "/chat",
+    response_model=ChatResponse,
+)
+async def chat(
+    request: ChatRequest,
+):
+    result = await inference_client.chat(
+        message=request.message,
+        model=request.model,
+        temperature=request.temperature,
+    )
+
+    return ChatResponse(**result)
 
 
 @app.post("/compare")

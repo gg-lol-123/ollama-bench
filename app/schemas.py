@@ -104,3 +104,18 @@ class TemperatureResult(BaseModel):
     raw_output: str
     metrics: InferenceMetrics
     succeeded: bool
+
+# Chat Assistant Schemas
+
+class ChatRequest(BaseModel):
+    message: str
+    model: str = "llama3.2:latest"
+    temperature: float = 0.3
+
+
+class ChatResponse(BaseModel):
+    response: str
+    model: str
+    tokens_generated: int
+    latency_ms: float
+
